@@ -35,6 +35,15 @@ jobs:
       - uses: actions/setup-dotnet@v4
         with:
           dotnet-version: 10.0.x
+      - run: dotnet restore IntegrationContractTester.sln
+      - name: Fail on vulnerable packages (including transitive)
+        shell: bash
+        run: |
+          dotnet list IntegrationContractTester.sln package --vulnerable --include-transitive | tee vulnerable.txt
+          if grep -q "has the following vulnerable packages" vulnerable.txt; then
+            echo "::error::Vulnerable packages found."
+            exit 1
+          fi
       - run: dotnet pack src/IntegrationContractTester --configuration Release --output artifacts
       - name: Install packed tool and run example
         shell: bash
