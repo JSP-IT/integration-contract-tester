@@ -58,7 +58,7 @@ jobs:
             echo "Expected exit code 1 for the breaking-change example, got $status."
             exit 1
           fi
-      - uses: actions/upload-artifact@v4
+      - uses: actions/upload-artifact@v7
         with:
           name: nupkg
           path: artifacts/*.nupkg
