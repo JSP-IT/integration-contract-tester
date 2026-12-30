@@ -3,6 +3,8 @@
 [![CI](https://github.com/JSP-IT/integration-contract-tester/actions/workflows/ci.yml/badge.svg?branch=main)](https://github.com/JSP-IT/integration-contract-tester/actions/workflows/ci.yml)
 [![Release](https://img.shields.io/github/v/release/JSP-IT/integration-contract-tester)](https://github.com/JSP-IT/integration-contract-tester/releases)
 [![License: MIT](https://img.shields.io/badge/license-MIT-blue.svg)](LICENSE)
+![.NET 10](https://img.shields.io/badge/.NET-10-512bd4)
+![OpenAPI 3](https://img.shields.io/badge/OpenAPI-3-6ba539)
 
 Integration Contract Tester is a local .NET command-line tool that compares API contracts before deployment. It highlights likely breaking changes separately from compatible additions and schema features it cannot safely evaluate, helping teams catch integration regressions during code review or CI.
 
