@@ -11,7 +11,7 @@ Only the latest release receives fixes.
 
 ## Scope
 
-`integration-contract-tester` reads contract files from the local file system,
+The tool (`ict`) reads contract files from the local file system,
 compares them and writes a report. Issues of particular interest:
 
 - a breaking change reported as non-breaking, or not reported at all, outside
